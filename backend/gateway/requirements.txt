@@ -1,0 +1,7 @@
+uvicorn==0.38.0
+fastapi==0.109.0
+httpx==0.26.0
+pydantic==2.5.0
+tenacity==8.2.3
+pydantic-settings
+pyjwt

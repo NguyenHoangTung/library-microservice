@@ -1,0 +1,6 @@
+uvicorn
+fastapi
+pydantic
+redis==5.0.1
+pydantic-settings
+aiokafka

@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+databases
+sqlalchemy
+asyncpg==0.29.0
+alembic==1.13.1
+aiokafka
